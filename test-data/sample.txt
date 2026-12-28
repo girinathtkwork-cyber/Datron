@@ -1,0 +1,10 @@
+Hello! This is a test file for our
+Distributed File Storage System.
+
+We are testing:
+1. Storage
+2. Retrieval
+3. Deletion
+4. Node independence
+
+This file will be uploaded to Node 1.
