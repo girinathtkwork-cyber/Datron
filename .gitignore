@@ -4,3 +4,4 @@ storage/
 test-data/sample.pdf
 test-data/reconstructed.txt
 test-data/sample.reconstructed.pdf
+.env
